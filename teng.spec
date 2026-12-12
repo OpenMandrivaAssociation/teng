@@ -15,6 +15,7 @@ BuildRequires:	slibtool
 BuildRequires:	autoconf automake libtool
 BuildRequires:	flex
 BuildRequires:	bison
+BuildRequires:	make
 
 %description
 Teng is a general purpose templating engine writen in C++ (i.e. library). It is
