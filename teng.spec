@@ -55,7 +55,8 @@ Development files from Teng.
 
 %configure2_5x
 
-%make
+# The generated flex lexer uses register, which C++17 rejects.
+%make CXXFLAGS="%{optflags} -Wno-register"
 
 %install
 
